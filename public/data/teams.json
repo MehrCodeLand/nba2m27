@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "teams": [
+    {
+      "id": "cle",
+      "city": "Cleveland",
+      "name": "Cavaliers",
+      "abbr": "CLE",
+      "conference": "East",
+      "arena": "Lakefront Arena",
+      "colors": { "primary": "#6f263d", "secondary": "#ffb81c", "trim": "#041e42" },
+      "players": [
+        { "id": "cle-1", "number": 3, "name": "Marcus Vale", "position": "PG", "height": 74, "ratings": { "speed": 88, "inside": 74, "midrange": 80, "three": 84, "freeThrow": 86, "steal": 80, "rebound": 45, "pass": 88, "stamina": 84 } },
+        { "id": "cle-2", "number": 9, "name": "Trey Bishop", "position": "SG", "height": 77, "ratings": { "speed": 82, "inside": 76, "midrange": 82, "three": 87, "freeThrow": 84, "steal": 72, "rebound": 52, "pass": 70, "stamina": 82 } },
+        { "id": "cle-3", "number": 21, "name": "Andre Kolt", "position": "SF", "height": 79, "ratings": { "speed": 78, "inside": 80, "midrange": 76, "three": 74, "freeThrow": 76, "steal": 74, "rebound": 68, "pass": 68, "stamina": 86 } },
+        { "id": "cle-4", "number": 32, "name": "Devon Ruiz", "position": "PF", "height": 81, "ratings": { "speed": 72, "inside": 85, "midrange": 70, "three": 62, "freeThrow": 70, "steal": 62, "rebound": 84, "pass": 60, "stamina": 84 } },
+        { "id": "cle-5", "number": 45, "name": "Ivan Petrov", "position": "C", "height": 84, "ratings": { "speed": 62, "inside": 90, "midrange": 64, "three": 40, "freeThrow": 62, "steal": 55, "rebound": 92, "pass": 58, "stamina": 80 } },
+        { "id": "cle-6", "number": 12, "name": "Ray Sutton", "position": "SG", "height": 76, "ratings": { "speed": 84, "inside": 68, "midrange": 74, "three": 80, "freeThrow": 80, "steal": 76, "rebound": 44, "pass": 72, "stamina": 88 } },
+        { "id": "cle-7", "number": 24, "name": "Nico Baraka", "position": "SF", "height": 80, "ratings": { "speed": 76, "inside": 74, "midrange": 70, "three": 70, "freeThrow": 72, "steal": 70, "rebound": 66, "pass": 64, "stamina": 86 } },
+        { "id": "cle-8", "number": 50, "name": "Otto Grimm", "position": "C", "height": 83, "ratings": { "speed": 58, "inside": 82, "midrange": 58, "three": 38, "freeThrow": 58, "steal": 50, "rebound": 86, "pass": 52, "stamina": 78 } }
+      ]
+    },
+    {
+      "id": "gsw",
+      "city": "Golden State",
+      "name": "Warriors",
+      "abbr": "GSW",
+      "conference": "West",
+      "arena": "Bay Pavilion",
+      "colors": { "primary": "#1d428a", "secondary": "#ffc72c", "trim": "#0b1c3d" },
+      "players": [
+        { "id": "gsw-1", "number": 30, "name": "Casey Lund", "position": "PG", "height": 75, "ratings": { "speed": 86, "inside": 74, "midrange": 88, "three": 96, "freeThrow": 94, "steal": 78, "rebound": 46, "pass": 88, "stamina": 88 } },
+        { "id": "gsw-2", "number": 11, "name": "Grant Mosley", "position": "SG", "height": 78, "ratings": { "speed": 78, "inside": 76, "midrange": 80, "three": 88, "freeThrow": 82, "steal": 86, "rebound": 58, "pass": 72, "stamina": 84 } },
+        { "id": "gsw-3", "number": 23, "name": "Damon Greer", "position": "SF", "height": 79, "ratings": { "speed": 76, "inside": 82, "midrange": 70, "three": 66, "freeThrow": 68, "steal": 84, "rebound": 76, "pass": 86, "stamina": 86 } },
+        { "id": "gsw-4", "number": 22, "name": "Wes Ferrall", "position": "PF", "height": 80, "ratings": { "speed": 74, "inside": 78, "midrange": 74, "three": 72, "freeThrow": 76, "steal": 70, "rebound": 74, "pass": 74, "stamina": 84 } },
+        { "id": "gsw-5", "number": 5, "name": "Kal Ostrom", "position": "C", "height": 83, "ratings": { "speed": 64, "inside": 86, "midrange": 62, "three": 44, "freeThrow": 64, "steal": 58, "rebound": 88, "pass": 60, "stamina": 80 } },
+        { "id": "gsw-6", "number": 4, "name": "Miles Trent", "position": "PG", "height": 74, "ratings": { "speed": 88, "inside": 66, "midrange": 74, "three": 78, "freeThrow": 84, "steal": 74, "rebound": 42, "pass": 82, "stamina": 88 } },
+        { "id": "gsw-7", "number": 18, "name": "Jonah Rieck", "position": "SF", "height": 79, "ratings": { "speed": 74, "inside": 72, "midrange": 72, "three": 76, "freeThrow": 74, "steal": 66, "rebound": 62, "pass": 66, "stamina": 82 } },
+        { "id": "gsw-8", "number": 41, "name": "Boris Kane", "position": "PF", "height": 82, "ratings": { "speed": 66, "inside": 80, "midrange": 62, "three": 50, "freeThrow": 62, "steal": 56, "rebound": 82, "pass": 56, "stamina": 78 } }
+      ]
+    },
+    {
+      "id": "phi",
+      "city": "Philadelphia",
+      "name": "76ers",
+      "abbr": "PHI",
+      "conference": "East",
+      "arena": "Liberty Center",
+      "colors": { "primary": "#006bb6", "secondary": "#ed174c", "trim": "#002b5c" },
+      "players": [
+        { "id": "phi-1", "number": 1, "name": "Tobias Lang", "position": "PG", "height": 76, "ratings": { "speed": 84, "inside": 76, "midrange": 78, "three": 82, "freeThrow": 84, "steal": 78, "rebound": 50, "pass": 90, "stamina": 84 } },
+        { "id": "phi-2", "number": 7, "name": "Eli Brandt", "position": "SG", "height": 78, "ratings": { "speed": 80, "inside": 74, "midrange": 80, "three": 84, "freeThrow": 82, "steal": 72, "rebound": 54, "pass": 70, "stamina": 82 } },
+        { "id": "phi-3", "number": 17, "name": "Kwame Doss", "position": "SF", "height": 80, "ratings": { "speed": 76, "inside": 82, "midrange": 74, "three": 70, "freeThrow": 74, "steal": 76, "rebound": 70, "pass": 68, "stamina": 86 } },
+        { "id": "phi-4", "number": 33, "name": "Luca Vento", "position": "PF", "height": 82, "ratings": { "speed": 70, "inside": 84, "midrange": 72, "three": 66, "freeThrow": 72, "steal": 62, "rebound": 82, "pass": 62, "stamina": 82 } },
+        { "id": "phi-5", "number": 21, "name": "Malik Osei", "position": "C", "height": 85, "ratings": { "speed": 66, "inside": 94, "midrange": 74, "three": 56, "freeThrow": 78, "steal": 60, "rebound": 94, "pass": 64, "stamina": 82 } },
+        { "id": "phi-6", "number": 8, "name": "Rico Alvarez", "position": "SG", "height": 77, "ratings": { "speed": 82, "inside": 70, "midrange": 74, "three": 78, "freeThrow": 80, "steal": 74, "rebound": 46, "pass": 74, "stamina": 86 } },
+        { "id": "phi-7", "number": 14, "name": "Sean Mabry", "position": "SF", "height": 79, "ratings": { "speed": 74, "inside": 72, "midrange": 70, "three": 72, "freeThrow": 72, "steal": 68, "rebound": 64, "pass": 66, "stamina": 84 } },
+        { "id": "phi-8", "number": 44, "name": "Dmitri Sarov", "position": "C", "height": 84, "ratings": { "speed": 60, "inside": 84, "midrange": 60, "three": 40, "freeThrow": 60, "steal": 52, "rebound": 88, "pass": 54, "stamina": 78 } }
+      ]
+    },
+    {
+      "id": "lal",
+      "city": "Los Angeles",
+      "name": "Lakers",
+      "abbr": "LAL",
+      "conference": "West",
+      "arena": "Sunset Dome",
+      "colors": { "primary": "#552583", "secondary": "#fdb927", "trim": "#2c1247" },
+      "players": [
+        { "id": "lal-1", "number": 6, "name": "Andre Kingsley", "position": "PG", "height": 80, "ratings": { "speed": 86, "inside": 92, "midrange": 82, "three": 76, "freeThrow": 76, "steal": 80, "rebound": 76, "pass": 94, "stamina": 88 } },
+        { "id": "lal-2", "number": 10, "name": "Zane Fowler", "position": "SG", "height": 78, "ratings": { "speed": 80, "inside": 72, "midrange": 80, "three": 86, "freeThrow": 84, "steal": 70, "rebound": 50, "pass": 68, "stamina": 82 } },
+        { "id": "lal-3", "number": 15, "name": "Omar Nadir", "position": "SF", "height": 80, "ratings": { "speed": 78, "inside": 78, "midrange": 76, "three": 76, "freeThrow": 78, "steal": 74, "rebound": 68, "pass": 70, "stamina": 84 } },
+        { "id": "lal-4", "number": 3, "name": "Bryce Halloran", "position": "PF", "height": 82, "ratings": { "speed": 72, "inside": 86, "midrange": 78, "three": 70, "freeThrow": 74, "steal": 66, "rebound": 86, "pass": 66, "stamina": 84 } },
+        { "id": "lal-5", "number": 28, "name": "Sipho Mbeki", "position": "C", "height": 84, "ratings": { "speed": 64, "inside": 88, "midrange": 62, "three": 42, "freeThrow": 64, "steal": 58, "rebound": 90, "pass": 58, "stamina": 80 } },
+        { "id": "lal-6", "number": 2, "name": "Jules Renard", "position": "PG", "height": 75, "ratings": { "speed": 84, "inside": 66, "midrange": 74, "three": 78, "freeThrow": 82, "steal": 76, "rebound": 44, "pass": 80, "stamina": 86 } },
+        { "id": "lal-7", "number": 19, "name": "Colt Reaves", "position": "SG", "height": 77, "ratings": { "speed": 78, "inside": 70, "midrange": 76, "three": 80, "freeThrow": 86, "steal": 68, "rebound": 48, "pass": 72, "stamina": 84 } },
+        { "id": "lal-8", "number": 55, "name": "Hank Duvall", "position": "PF", "height": 82, "ratings": { "speed": 66, "inside": 78, "midrange": 64, "three": 52, "freeThrow": 64, "steal": 58, "rebound": 82, "pass": 56, "stamina": 80 } }
+      ]
+    },
+    {
+      "id": "bos",
+      "city": "Boston",
+      "name": "Celtics",
+      "abbr": "BOS",
+      "conference": "East",
+      "arena": "Harbor Garden",
+      "colors": { "primary": "#007a33", "secondary": "#ba9653", "trim": "#04321a" },
+      "players": [
+        { "id": "bos-1", "number": 4, "name": "Holden Pike", "position": "PG", "height": 75, "ratings": { "speed": 86, "inside": 72, "midrange": 80, "three": 86, "freeThrow": 88, "steal": 82, "rebound": 46, "pass": 86, "stamina": 86 } },
+        { "id": "bos-2", "number": 0, "name": "Jayden Roe", "position": "SG", "height": 80, "ratings": { "speed": 82, "inside": 84, "midrange": 84, "three": 88, "freeThrow": 84, "steal": 74, "rebound": 66, "pass": 74, "stamina": 86 } },
+        { "id": "bos-3", "number": 7, "name": "Malachi Ford", "position": "SF", "height": 80, "ratings": { "speed": 80, "inside": 80, "midrange": 80, "three": 82, "freeThrow": 82, "steal": 80, "rebound": 68, "pass": 76, "stamina": 86 } },
+        { "id": "bos-4", "number": 42, "name": "Rune Halvard", "position": "PF", "height": 82, "ratings": { "speed": 70, "inside": 84, "midrange": 72, "three": 68, "freeThrow": 72, "steal": 64, "rebound": 84, "pass": 64, "stamina": 82 } },
+        { "id": "bos-5", "number": 36, "name": "Terrence Vaughn", "position": "C", "height": 83, "ratings": { "speed": 66, "inside": 86, "midrange": 66, "three": 54, "freeThrow": 68, "steal": 60, "rebound": 88, "pass": 62, "stamina": 82 } },
+        { "id": "bos-6", "number": 11, "name": "Deshawn Blyth", "position": "SG", "height": 77, "ratings": { "speed": 82, "inside": 70, "midrange": 74, "three": 80, "freeThrow": 80, "steal": 76, "rebound": 46, "pass": 72, "stamina": 86 } },
+        { "id": "bos-7", "number": 26, "name": "Aleks Novak", "position": "SF", "height": 79, "ratings": { "speed": 74, "inside": 72, "midrange": 72, "three": 74, "freeThrow": 76, "steal": 68, "rebound": 62, "pass": 68, "stamina": 84 } },
+        { "id": "bos-8", "number": 40, "name": "Gus Pallini", "position": "C", "height": 84, "ratings": { "speed": 60, "inside": 80, "midrange": 58, "three": 40, "freeThrow": 60, "steal": 52, "rebound": 86, "pass": 54, "stamina": 78 } }
+      ]
+    },
+    {
+      "id": "mia",
+      "city": "Miami",
+      "name": "Heat",
+      "abbr": "MIA",
+      "conference": "East",
+      "arena": "Bayside Forum",
+      "colors": { "primary": "#98002e", "secondary": "#f9a01b", "trim": "#1a1a1a" },
+      "players": [
+        { "id": "mia-1", "number": 22, "name": "Jared Kemp", "position": "SF", "height": 79, "ratings": { "speed": 80, "inside": 86, "midrange": 84, "three": 74, "freeThrow": 84, "steal": 88, "rebound": 70, "pass": 82, "stamina": 90 } },
+        { "id": "mia-2", "number": 13, "name": "Bam Okoro", "position": "C", "height": 81, "ratings": { "speed": 76, "inside": 84, "midrange": 74, "three": 54, "freeThrow": 72, "steal": 74, "rebound": 88, "pass": 74, "stamina": 86 } },
+        { "id": "mia-3", "number": 14, "name": "Tyler Cross", "position": "SG", "height": 76, "ratings": { "speed": 84, "inside": 72, "midrange": 78, "three": 86, "freeThrow": 82, "steal": 72, "rebound": 46, "pass": 74, "stamina": 84 } },
+        { "id": "mia-4", "number": 55, "name": "Duncan Reyes", "position": "SF", "height": 78, "ratings": { "speed": 74, "inside": 66, "midrange": 76, "three": 90, "freeThrow": 86, "steal": 62, "rebound": 50, "pass": 66, "stamina": 82 } },
+        { "id": "mia-5", "number": 7, "name": "Kyle Marek", "position": "PG", "height": 74, "ratings": { "speed": 82, "inside": 68, "midrange": 76, "three": 78, "freeThrow": 84, "steal": 76, "rebound": 42, "pass": 84, "stamina": 84 } },
+        { "id": "mia-6", "number": 5, "name": "Nate Alonzo", "position": "PF", "height": 81, "ratings": { "speed": 70, "inside": 78, "midrange": 68, "three": 62, "freeThrow": 68, "steal": 64, "rebound": 80, "pass": 60, "stamina": 82 } },
+        { "id": "mia-7", "number": 9, "name": "Fabio Sartre", "position": "SG", "height": 77, "ratings": { "speed": 78, "inside": 68, "midrange": 72, "three": 76, "freeThrow": 78, "steal": 70, "rebound": 48, "pass": 70, "stamina": 84 } },
+        { "id": "mia-8", "number": 31, "name": "Cyrus Bell", "position": "C", "height": 83, "ratings": { "speed": 62, "inside": 80, "midrange": 60, "three": 42, "freeThrow": 60, "steal": 54, "rebound": 84, "pass": 54, "stamina": 78 } }
+      ]
+    },
+    {
+      "id": "chi",
+      "city": "Chicago",
+      "name": "Bulls",
+      "abbr": "CHI",
+      "conference": "East",
+      "arena": "Windy City Arena",
+      "colors": { "primary": "#ce1141", "secondary": "#f2f2f2", "trim": "#111111" },
+      "players": [
+        { "id": "chi-1", "number": 23, "name": "Michael Vance", "position": "SG", "height": 78, "ratings": { "speed": 90, "inside": 92, "midrange": 94, "three": 80, "freeThrow": 90, "steal": 90, "rebound": 62, "pass": 80, "stamina": 92 } },
+        { "id": "chi-2", "number": 33, "name": "Scott Pippen-Ray", "position": "SF", "height": 80, "ratings": { "speed": 84, "inside": 82, "midrange": 80, "three": 74, "freeThrow": 78, "steal": 88, "rebound": 74, "pass": 86, "stamina": 90 } },
+        { "id": "chi-3", "number": 91, "name": "Dennis Roarke", "position": "PF", "height": 80, "ratings": { "speed": 76, "inside": 72, "midrange": 58, "three": 44, "freeThrow": 52, "steal": 78, "rebound": 96, "pass": 62, "stamina": 90 } },
+        { "id": "chi-4", "number": 9, "name": "Ron Halsey", "position": "PG", "height": 75, "ratings": { "speed": 84, "inside": 68, "midrange": 76, "three": 80, "freeThrow": 82, "steal": 78, "rebound": 44, "pass": 84, "stamina": 84 } },
+        { "id": "chi-5", "number": 13, "name": "Luc Bergeron", "position": "C", "height": 84, "ratings": { "speed": 62, "inside": 84, "midrange": 62, "three": 46, "freeThrow": 64, "steal": 58, "rebound": 88, "pass": 58, "stamina": 80 } },
+        { "id": "chi-6", "number": 8, "name": "Zach Ivey", "position": "SG", "height": 77, "ratings": { "speed": 80, "inside": 72, "midrange": 76, "three": 82, "freeThrow": 84, "steal": 70, "rebound": 48, "pass": 72, "stamina": 84 } },
+        { "id": "chi-7", "number": 24, "name": "Patrick Wilcox", "position": "SF", "height": 80, "ratings": { "speed": 76, "inside": 76, "midrange": 74, "three": 72, "freeThrow": 74, "steal": 72, "rebound": 68, "pass": 66, "stamina": 84 } },
+        { "id": "chi-8", "number": 2, "name": "Nikola Vrsic", "position": "PF", "height": 82, "ratings": { "speed": 66, "inside": 78, "midrange": 66, "three": 58, "freeThrow": 66, "steal": 58, "rebound": 80, "pass": 58, "stamina": 80 } }
+      ]
+    },
+    {
+      "id": "nyk",
+      "city": "New York",
+      "name": "Knicks",
+      "abbr": "NYK",
+      "conference": "East",
+      "arena": "Midtown Coliseum",
+      "colors": { "primary": "#006bb6", "secondary": "#f58426", "trim": "#0a2a4a" },
+      "players": [
+        { "id": "nyk-1", "number": 11, "name": "Jalen Brooks", "position": "PG", "height": 73, "ratings": { "speed": 84, "inside": 84, "midrange": 88, "three": 82, "freeThrow": 88, "steal": 74, "rebound": 50, "pass": 86, "stamina": 88 } },
+        { "id": "nyk-2", "number": 30, "name": "Julius Kane", "position": "PF", "height": 80, "ratings": { "speed": 74, "inside": 88, "midrange": 78, "three": 68, "freeThrow": 72, "steal": 66, "rebound": 88, "pass": 72, "stamina": 86 } },
+        { "id": "nyk-3", "number": 25, "name": "Isaiah Frost", "position": "SG", "height": 78, "ratings": { "speed": 80, "inside": 74, "midrange": 78, "three": 84, "freeThrow": 82, "steal": 76, "rebound": 54, "pass": 70, "stamina": 84 } },
+        { "id": "nyk-4", "number": 32, "name": "Karl Ostberg", "position": "C", "height": 84, "ratings": { "speed": 64, "inside": 86, "midrange": 76, "three": 70, "freeThrow": 82, "steal": 56, "rebound": 88, "pass": 60, "stamina": 80 } },
+        { "id": "nyk-5", "number": 9, "name": "Donte Marsh", "position": "SF", "height": 79, "ratings": { "speed": 78, "inside": 74, "midrange": 74, "three": 78, "freeThrow": 78, "steal": 78, "rebound": 62, "pass": 70, "stamina": 84 } },
+        { "id": "nyk-6", "number": 3, "name": "Josh Hartline", "position": "SG", "height": 77, "ratings": { "speed": 78, "inside": 76, "midrange": 72, "three": 74, "freeThrow": 76, "steal": 72, "rebound": 66, "pass": 72, "stamina": 86 } },
+        { "id": "nyk-7", "number": 20, "name": "Miguel Santos", "position": "SF", "height": 79, "ratings": { "speed": 76, "inside": 72, "midrange": 70, "three": 72, "freeThrow": 74, "steal": 70, "rebound": 60, "pass": 66, "stamina": 82 } },
+        { "id": "nyk-8", "number": 44, "name": "Bo Whitfield", "position": "C", "height": 83, "ratings": { "speed": 60, "inside": 80, "midrange": 58, "three": 40, "freeThrow": 62, "steal": 52, "rebound": 84, "pass": 54, "stamina": 78 } }
+      ]
+    }
+  ]
+}

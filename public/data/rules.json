@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "court": {
+    "length": 94,
+    "width": 50,
+    "rimInset": 5.25,
+    "rimHeight": 10,
+    "rimRadius": 0.75,
+    "threePointRadius": 23.75,
+    "threePointCornerY": 3,
+    "threePointCornerX": 14,
+    "freeThrowLineX": 19,
+    "freeThrowCircleRadius": 6,
+    "paintHalfWidth": 8,
+    "restrictedAreaRadius": 4,
+    "centerCircleRadius": 6
+  },
+  "scoring": {
+    "insideArc": 2,
+    "outsideArc": 3,
+    "freeThrow": 1
+  },
+  "fouls": {
+    "bonusThreshold": 5,
+    "foulOutLimit": 6,
+    "stealFoulChance": 0.12,
+    "shootingFoulChance": 0.09
+  },
+  "violations": {
+    "shotClock": true,
+    "backcourt": true,
+    "outOfBounds": true,
+    "travel": false
+  },
+  "physics": {
+    "baseSpeed": 15.5,
+    "sprintMultiplier": 1.32,
+    "ballHandlerPenalty": 0.94,
+    "passSpeed": 46,
+    "reboundReach": 6.5,
+    "stealRange": 5.5,
+    "contestRange": 7
+  },
+  "shooting": {
+    "maxChargeSeconds": 0.85,
+    "releaseWindow": 0.18,
+    "baseMakeInside": 0.58,
+    "baseMakeMid": 0.42,
+    "baseMakeThree": 0.34,
+    "contestPenalty": 0.3,
+    "timingBonus": 0.15,
+    "movementPenalty": 0.12
+  }
+}

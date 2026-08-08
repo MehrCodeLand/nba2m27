@@ -1,0 +1,22 @@
+export const GameEvents = Object.freeze({
+  MATCH_STARTED: 'match:started',
+  MATCH_ENDED: 'match:ended',
+  PERIOD_STARTED: 'period:started',
+  PERIOD_ENDED: 'period:ended',
+  POSSESSION_CHANGED: 'possession:changed',
+  SHOT_RELEASED: 'shot:released',
+  SHOT_MADE: 'shot:made',
+  SHOT_MISSED: 'shot:missed',
+  REBOUND: 'ball:rebound',
+  PASS_STARTED: 'pass:started',
+  PASS_COMPLETED: 'pass:completed',
+  STEAL: 'defense:steal',
+  BLOCK: 'defense:block',
+  FOUL: 'rules:foul',
+  VIOLATION: 'rules:violation',
+  FREE_THROW_STARTED: 'freethrow:started',
+  FREE_THROW_RESULT: 'freethrow:result',
+  INBOUND: 'ball:inbound',
+  ANNOUNCE: 'hud:announce',
+  CONTROL_SWITCHED: 'input:controlSwitched'
+});

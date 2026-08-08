@@ -1,0 +1,18 @@
+{
+  "name": "nba2m27",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight arcade basketball game with broadcast camera, local multiplayer and CPU opponents",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.5"
+  }
+}

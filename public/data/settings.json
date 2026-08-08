@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "defaults": {
+    "quarterCount": 4,
+    "quarterSeconds": 60,
+    "shotClockSeconds": 24,
+    "backcourtSeconds": 8,
+    "difficulty": "pro",
+    "gameSpeed": 1,
+    "playersPerSide": 5,
+    "showPlayerNames": false,
+    "sfxEnabled": true,
+    "cameraMode": "broadcast"
+  },
+  "ranges": {
+    "quarterCount": {
+      "min": 1,
+      "max": 4,
+      "step": 1
+    },
+    "quarterSeconds": {
+      "min": 30,
+      "max": 720,
+      "step": 30
+    },
+    "shotClockSeconds": {
+      "min": 8,
+      "max": 35,
+      "step": 1
+    },
+    "backcourtSeconds": {
+      "min": 5,
+      "max": 12,
+      "step": 1
+    },
+    "gameSpeed": {
+      "min": 0.6,
+      "max": 1.6,
+      "step": 0.1
+    },
+    "playersPerSide": {
+      "min": 1,
+      "max": 5,
+      "step": 1
+    }
+  },
+  "difficulties": [
+    {
+      "id": "rookie",
+      "label": "Rookie",
+      "cpuReaction": 0.55,
+      "cpuAccuracy": 0.78,
+      "cpuAggression": 0.5
+    },
+    {
+      "id": "pro",
+      "label": "Pro",
+      "cpuReaction": 0.8,
+      "cpuAccuracy": 1.0,
+      "cpuAggression": 0.75
+    },
+    {
+      "id": "allstar",
+      "label": "All-Star",
+      "cpuReaction": 1.0,
+      "cpuAccuracy": 1.15,
+      "cpuAggression": 0.95
+    }
+  ],
+  "cameraModes": [
+    {
+      "id": "broadcast",
+      "label": "Broadcast"
+    },
+    {
+      "id": "wide",
+      "label": "Wide"
+    },
+    {
+      "id": "low",
+      "label": "Courtside"
+    }
+  ]
+}
